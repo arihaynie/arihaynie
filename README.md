@@ -1,6 +1,12 @@
-## My Hobbies
-One of my hobbies is statistics. I love statistics so much I could do it all day!
-## Hello World
-Here is the code for Hello World in Python:
-```{python}
-print(“Hello World”)
+#Hi, I'm Arianna
+I'm a statistics student at BYU interested in sports and the social sciences.
+##Tools
+R, Python, SQL
+##Contact
+[LinkedIn](https://www.linkedin.com/in/arianna-haynie/) 
+[Handshake](https://app.joinhandshake.com/profiles/buptcd)
+anhaynie1@gmail.com
+
+
+
+
